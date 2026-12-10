@@ -24,6 +24,7 @@ Whalory gives the AI you already use a copywriter's working method and a voice p
   <a href="#where-it-installs"><img alt="Install routes for seven AI hosts, plus any chat by pasting" src="https://img.shields.io/badge/AI%20hosts-7%20%2B%20any%20chat-9DABCC?style=flat-square&labelColor=23282D"></a>
   <img alt="Python 3.8 or later, standard library only" src="https://img.shields.io/badge/python-3.8%2B%2C%20stdlib%20only-D8D4C9?style=flat-square&labelColor=23282D">
   <a href="#the-benchmark"><img alt="Benchmark: pending" src="https://img.shields.io/badge/benchmark-pending-C89C90?style=flat-square&labelColor=23282D"></a>
+  <a href="https://glama.ai/mcp/servers/gilebehnam/whalory"><img alt="Whalory MCP server: quality and maintenance score on Glama" src="https://glama.ai/mcp/servers/gilebehnam/whalory/badges/score.svg"></a>
 </p>
 
 <br>
