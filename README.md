@@ -362,7 +362,7 @@ Whalory is made by **[Whalya](https://github.com/whalya-studio)**, a product-led
 | Product | What it does | Website |
 |:--|:--|:--|
 | **[Whalyom](https://github.com/gilebehnam/whalyom)** | Your entire marketing department inside Claude Code: 536 AI agents in 28 departments. Open source. | [whalyom.com](https://whalyom.com) |
-| **[Whalyon](https://github.com/gilebehnam/whalyon)** | Short assessments in Persian for people and businesses: 149 tests, each ending in a plain-language report and one next step. All experimental; an assessment, not a diagnosis. | [whalyon.com](https://whalyon.com) |
+| **[Whalyon](https://github.com/gilebehnam/whalyon)** | Short assessments in Persian for people and businesses: 149 tests, each ending in a plain-language report and one next step. Validity studies are not complete yet; an assessment, not a diagnosis. | [whalyon.com](https://whalyon.com) |
 
 Whalya was founded by **[Behnam Jafari Balalami](https://behnaam.com)**. More about the studio: [github.com/whalya-studio](https://github.com/whalya-studio).
 
